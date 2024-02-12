@@ -3,6 +3,7 @@ Prepared by: Nick Ford, Caleb Roe, Travis Johnson
 <h1>Intended Progress</h1>
 For Sprint 1, we had two main goals: Set up Firebase database structure and basic UI components for Owned Constructions and Create vue3 test cases. We also wanted to make sure for this sprint we had a working understanding of how the existing project worked in the code base and rendered to a webpage.
 
+
 Nick planned to create test cases for several files to learn the codebase and set up the Back-end creation of construction and user objects to suit the new feature of starring constructions.
 
 Caleb planned on creating his set of test cases, creating the new UI components for owned and starred constructions, and working on getting a framework for the new database filters and logic through Firebase.
