@@ -16,15 +16,15 @@ As a whole, we are on track with the progress slated for this sprint. we had goo
 
 Nick's reflection
 
-Caleb's reflection - as a whole, I am happy with my progress so far, I completed all the major tasks I had barring the few that need help from the clients (SPH-28-revision). Having previous experience with vuejs and Firebase, its been easier to quickly get used to the existing code-base and start developing the features assigned to this sprints backlog. I learned a lot already with making sure the repo is setup correctly before jumping into development. 
+Caleb's reflection - overall, I am happy with my progress so far, I completed all the major tasks I had barring the few that need help from the clients (SPH-28-revision). Having previous experience with vuejs and Firebase, its been easier to quickly get used to the existing code-base and start developing the features assigned to this sprints backlog. I learned a lot already with making sure the repo is setup correctly before jumping into development. 
 
 Travis's reflection
 
 <h1>Problems Encountered</h1>
-we encountered several problems during this first sprint. First, we ran into issues with the repo setup not working to fork back to the clients repo. we fixed this and had confirmed we were good with the current client commits, but during initial feature development, we found out there were 
+we encountered several problems during this first sprint. First, we ran into issues with the repo setup not working to fork back to the clients repo. we fixed this and had confirmed we were good with the current client commits, but during initial feature development, we found out there were missing client commits that we needed. second, we ran into issues getting a Vercel sandbox environment working due to some back-end dependencies. so for right now we have only been able to local-host on individual machines.  
 Nick's Problems 
 
-Caleb's Problems 
+Caleb's Problems - I headed up the vercel playground setup and ran into the dependency issue
 
 Travis's Problems 
 
