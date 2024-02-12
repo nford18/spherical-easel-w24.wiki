@@ -2,12 +2,12 @@ Prepared by: Nick Ford, Caleb Roe, Travis Johnson
 
 <h1>Intended Progress</h1>
 For Sprint 1, we had two main goals: Set up Firebase database structure and basic UI components for Owned Constructions and Create vue3 test cases. We also wanted to make sure for this sprint we had a working understanding of how the existing project worked in the code base and rendered to a webpage.
-</br>
+<br>
 Nick planned to create test cases for several files to learn the codebase and set up the Back-end creation of construction and user objects to suit the new feature of starring constructions.
 
 Caleb planned on creating his set of test cases, creating the new UI components for owned and starred constructions, and working on getting a framework for the new database filters and logic through Firebase.
 
-Travis was delegated the tasks of setting up his .env the Firebase API, getting a better understanding of the codebase, and implementing construction deletion.
+Travis was delegated the tasks of setting up his .env with the Firebase API, getting a better understanding of the codebase, and implementing construction deletion.
 
 <h1>Progress Reflection</h1>
 As a whole, we are on track with the progress slated for this sprint. we had good meetings with the clients and they were able to quickly resolve any questions or issues that we had during this sprint. 
@@ -25,7 +25,7 @@ The first problem that Nick encountered was simply time. Balancing time between 
 
 Caleb headed up the vercel playground setup and ran into the dependency issue. Other than that, everything was fine with the sprint setup in Jira, estimation points seemed to be about right for the tasks we did get done. The larger stories were broken up into child tasks with multiple contributors for the whole story so he feels that estimation worked out.
 
-The problems Travis faced included difficulties in setting up my device and troubleshooting its issues. Additionally, evaluating the extensive codebase with his limited knowledge of the technologies proved challenging. Moreover, balancing time for the project and ensuring equitable contributions alongside my teammates has been a significant concern.  
+The problems Travis faced included difficulties in setting up his device and troubleshooting its issues. Additionally, evaluating the extensive codebase with his limited knowledge of the technologies proved challenging. Moreover, balancing time for the project and ensuring equitable contributions alongside my teammates has been a significant concern.  
 
 <h1>Project Progress</h1>
 We hit about where we were looking to be for the end of this sprint. We had a lot of wiggle room considering one of the main goals of this sprint was testing and tweaking the firebase database. We have new UI component elements that are displaying with static information. 
