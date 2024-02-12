@@ -22,6 +22,7 @@ Travis' reflection - I'm feeling a bit disappointed with my progress on this pro
 
 <h1>Problems Encountered</h1>
 We encountered several problems during this first sprint. First, we ran into issues with the repo setup not working to fork back to the clients repo. we fixed this and had confirmed we were good with the current client commits, but during initial feature development, we found out there were missing client commits that we needed. Second, we found out testing had to be put on hold for the entire team due to client testing needed for the main construction files. Finally, we ran into issues getting a Vercel sandbox environment working due to some back-end dependencies. so for right now we have only been able to local-host on individual machines.  
+
 Nick's Problems 
 
 Caleb's Problems - I headed up the vercel playground setup and ran into the dependency issue. other than that, everything was fine with the sprint setup in Jira, estimation points seemed to be about right for the tasks we did get done. the larger stories were broken up into child tasks with multiple contributors for the whole story so I feel that estimation worked out.
@@ -29,13 +30,13 @@ Caleb's Problems - I headed up the vercel playground setup and ran into the depe
 Travis' Problems - The problems I faced included difficulties in setting up my device and troubleshooting its issues. Additionally, evaluating the extensive codebase with my limited knowledge of the technologies proved challenging. Moreover, balancing time for the project and ensuring equitable contributions alongside my teammates has been a significant concern.  
 
 <h1>Project Progress</h1>
-We hit about where we were looking to be for the end of this sprint. We had a lot of wiggle room considering one of the main goals of this sprint was testing and tweaking the firebase database. we have new UI component elements that are displaying with static information. 
+We hit about where we were looking to be for the end of this sprint. We had a lot of wiggle room considering one of the main goals of this sprint was testing and tweaking the firebase database. We have new UI component elements that are displaying with static information. 
 
 Nick's Progress
 
 Caleb's Progress - I have a couple changes I will be recommending for the next sprint, first more focus on breaking up the stories and subtasks down more. I think we were fine with velocity, we just had stories that we were unable to complete due to client changes.
 
-Travis's Progress
+Travis' Progress - Regarding my progress, I still have most of my tasks from this sprint in progress, which will need to be carried over and implemented in the next sprint.
 
 <h1>Update of Burndown Chart</h1>
 
@@ -51,7 +52,7 @@ Nick's reflection
 
 Caleb's reflection - having everyone working on a localHost with individual issue branches has been really effective so far. I think we need to be meeting more for the code revisions so that everyone is on the same page. I think as a team we need to improve on communicating what we are working on and when we are busy.
 
-Travis's reflection
+Travis' reflection - I'm on board with Caleb's point. Our team communication is okay, but we could definitely step it up. I'll start speaking up quicker when I run into issues and ask for help understanding what I am working on.
 
 <h1>Conclusion</h1>
 discussion on completed items
