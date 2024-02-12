@@ -29,9 +29,10 @@ Nick's Progress
 Caleb's Progress
 
 Travis's Progress
+![sprint1-burndown](https://github.com/nford18/spherical-easel-w24/assets/100630232/77e7f985-7999-4455-9264-d9c852daa744)
 
 <h1>Update of Burndown Chart</h1>
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+
 discussion on the chart
 
 modifications to incomplete tasks
