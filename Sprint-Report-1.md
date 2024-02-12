@@ -47,7 +47,7 @@ new tasks for sprint 2
 
 <h1>Teamwork Reflections</h1>
 
-Nick's reflection
+Nick thinks that the team has been a little disconnected. We met three times over the sprint and did not talk much besides that. More effective communication will make progress easier and time spent on issues more efficient.
 
 Having everyone working on a localHost with individual issue branches has been really effective so far. Caleb thinks we need to be meeting more for the code revisions so that everyone is on the same page. He thinks as a team we need to improve on communicating what we are working on and when we are busy.
 
