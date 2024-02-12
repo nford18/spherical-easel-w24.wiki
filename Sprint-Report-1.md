@@ -9,7 +9,7 @@ Nick's goals
 
 Caleb's goals - I planned on creating my set of test cases, creating the new UI components for owned and starred constructions, and work on getting a framework for the new database filters and logic through Firebase.
 
-Travis's goals
+Travis' goals - I was delegated the tasks of setting up my .env file with the Firebase API, getting a better understanding of the codebase, and implementing construction deletion.
 
 <h1>Progress Reflection</h1>
 As a whole, we are on track with the progress slated for this sprint. we had good meetings with the clients and they were able to quickly resolve any questions or issues that we had during this sprint. 
@@ -18,7 +18,7 @@ Nick's reflection
 
 Caleb's reflection - overall, I am happy with my progress so far, I completed all the major tasks I had barring the few that need help from the clients (SPH-28-revision). Having previous experience with vuejs and Firebase, its been easier to quickly get used to the existing code-base and start developing the features assigned to this sprints backlog. I learned a lot already with making sure the repo is setup correctly before jumping into development. 
 
-Travis's reflection
+Travis' reflection - I'm feeling a bit disappointed with my progress on this project so far. I've encountered several issues with my personal device, and the scale of the project has been quite overwhelming. Since I have little to no experience with the technologies involved, it's been challenging for me to grasp what's needed to implement the delegated tasks. However, I'm determined to overcome these obstacles and learn as much as I can along the way.
 
 <h1>Problems Encountered</h1>
 We encountered several problems during this first sprint. First, we ran into issues with the repo setup not working to fork back to the clients repo. we fixed this and had confirmed we were good with the current client commits, but during initial feature development, we found out there were missing client commits that we needed. Second, we found out testing had to be put on hold for the entire team due to client testing needed for the main construction files. Finally, we ran into issues getting a Vercel sandbox environment working due to some back-end dependencies. so for right now we have only been able to local-host on individual machines.  
@@ -26,7 +26,7 @@ Nick's Problems
 
 Caleb's Problems - I headed up the vercel playground setup and ran into the dependency issue. other than that, everything was fine with the sprint setup in Jira, estimation points seemed to be about right for the tasks we did get done. the larger stories were broken up into child tasks with multiple contributors for the whole story so I feel that estimation worked out.
 
-Travis's Problems 
+Travis' Problems - The problems I faced included difficulties in setting up my device and troubleshooting its issues. Additionally, evaluating the extensive codebase with my limited knowledge of the technologies proved challenging. Moreover, balancing time for the project and ensuring equitable contributions alongside my teammates has been a significant concern.  
 
 <h1>Project Progress</h1>
 We hit about where we were looking to be for the end of this sprint. We had a lot of wiggle room considering one of the main goals of this sprint was testing and tweaking the firebase database. we have new UI component elements that are displaying with static information. 
