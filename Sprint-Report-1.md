@@ -31,7 +31,7 @@ Caleb's Progress
 Travis's Progress
 
 <h1>Update of Burndown Chart</h1>
-[Untitled](https://github.com/nford18/spherical-easel-w24/assets/100630232/c4f6c80c-6319-42e6-832f-ad283aecc4f3)
+[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
 discussion on the chart
 
 modifications to incomplete tasks
