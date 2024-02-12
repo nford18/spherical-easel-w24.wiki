@@ -12,7 +12,7 @@ Travis was delegated the tasks of setting up his .env with the Firebase API, get
 
 <h1>Progress Reflection</h1>
 As a whole, we are on track with the progress slated for this sprint. we had good meetings with the clients and they were able to quickly resolve any questions or issues that we had during this sprint. 
-<br>
+<br><br>
 Nick feels the middle of the road on his progress. He set up his environment and IDE in a way to better facilitate his role as GitHub Master. Without the chance to better understand the massive codebase through testing - the clients moved this task to a later sprint - it was difficult for Nick to find the pieces of code that related to his issues. This will hopefully be amended through the next Sprint.
 
 Overall, Caleb is happy with his progress so far, he completed all the major tasks he had, barring the few that need help from the clients (SPH-28-revision). Having previous experience with vuejs and Firebase, it's been easier for him to quickly get used to the existing code-base and start developing the features assigned to this sprints backlog. He learned a lot already with making sure the repo is set up correctly before jumping into development. 
@@ -21,7 +21,7 @@ Travis is feeling a bit disappointed with his progress on this project so far. H
 
 <h1>Problems Encountered</h1>
 We encountered several problems during this first sprint. First, we ran into issues with the repo setup not working to fork back to the clients repo. We fixed this and confirmed we were good with the current client commits, but during initial feature development, we found out there were missing client commits that we needed. Second, we found out testing had to be put on hold for the entire team due to client testing needed for the main construction files. Finally, we ran into issues getting a Vercel sandbox environment working due to some back-end dependencies. so for right now we have only been able to local-host on individual machines.  
-<br>
+<br><br>
 The first problem that Nick encountered was simply time. Balancing time between other classes and his other capstone did not lean in this project's favor for this sprint. For the next sprint, Nick will schedule his work time better. Also, as mentioned above, the clients delayed the testing task to a later sprint due to issues they were having with the testing framework. This meant that Nick did not have that time to figure out the codebase before jumping into the deep end of task work.
 
 Caleb headed up the vercel playground setup and ran into the dependency issue. Other than that, everything was fine with the sprint setup in Jira, estimation points seemed to be about right for the tasks we did get done. The larger stories were broken up into child tasks with multiple contributors for the whole story so he feels that estimation worked out.
@@ -30,7 +30,7 @@ The problems Travis faced included difficulties in setting up his device and tro
 
 <h1>Project Progress</h1>
 We hit about where we were looking to be for the end of this sprint. We had a lot of wiggle room considering one of the main goals of this sprint was testing and tweaking the firebase database. We have new UI component elements that are displaying with static information. 
-<br>
+<br><br>
 Nick did not make much progress on his tasks for this sprint due to the aforementioned knowledge gap. So far he updated the object definitions users and constructions but not where those are sent to Firebase. This issue will be pushed to Sprint 2.
 
 Caleb had a couple of changes he will be recommending for the next sprint, first more focus on breaking up the stories and subtasks. Second, how the work is getting delegated and structured per the clients goals. He thinks we were fine with velocity, we just had stories that we were unable to complete due to client changes.
