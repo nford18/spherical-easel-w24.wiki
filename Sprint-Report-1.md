@@ -7,7 +7,7 @@ Nick planned to create test cases for several files to learn the codebase and se
 
 Caleb planned on creating his set of test cases, creating the new UI components for owned and starred constructions, and working on getting a framework for the new database filters and logic through Firebase.
 
-Travis was delegated the tasks of setting up my .env file with the Firebase API, getting a better understanding of the codebase, and implementing construction deletion.
+Travis was delegated the tasks of setting up his .env the Firebase API, getting a better understanding of the codebase, and implementing construction deletion.
 
 <h1>Progress Reflection</h1>
 As a whole, we are on track with the progress slated for this sprint. we had good meetings with the clients and they were able to quickly resolve any questions or issues that we had during this sprint. 
