@@ -5,7 +5,7 @@ Team goals and how we started
 
 For Sprint 1, we had two main goals: Set up Firebase database structure and basic UI components for Owned Constructions and Create vue3 test cases. We also wanted to make sure for this sprint we had a working understanding of how the existing project worked in the code base and rendered to a webpage.
 
-Nick's goals
+### Nick's goals ###
 
 Caleb's goals - I planned on creating my set of test cases, creating the new UI components for owned and starred constructions, and work on getting a framework for the new database filters and logic through Firebase.
 
@@ -52,7 +52,7 @@ Nick's reflection
 
 Caleb's reflection - having everyone working on a localHost with individual issue branches has been really effective so far. I think we need to be meeting more for the code revisions so that everyone is on the same page. I think as a team we need to improve on communicating what we are working on and when we are busy.
 
-Travis' reflection - I'm on board with Caleb's point. Our team communication is okay, but we could definitely step it up. I'll start speaking up quicker when I run into issues and ask for help understanding what I am working on.
+Travis' reflection - I'm on board with Caleb's point. Our team communication is okay, but we could definitely step it up. I'll start speaking up quicker when I run into issues and ask for help understanding what I am working on. I will also ensure that I let my team know ahead of time when I am unavailable. 
 
 <h1>Conclusion</h1>
 discussion on completed items
