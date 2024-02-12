@@ -31,8 +31,9 @@ Caleb's Progress
 Travis's Progress
 
 <h1>Update of Burndown Chart</h1>
-![sprint1-burndown](https://github.com/nford18/spherical-easel-w24/assets/100630232/77e7f985-7999-4455-9264-d9c852daa744)
+
 discussion on the chart
+![sprint1-burndown](https://github.com/nford18/spherical-easel-w24/assets/100630232/f09eba6b-dd9e-48f5-b4f1-8e4ad4bd18c8)
 
 modifications to incomplete tasks
 new tasks for sprint 2
