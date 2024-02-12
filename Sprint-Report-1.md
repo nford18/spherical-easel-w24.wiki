@@ -21,23 +21,26 @@ Caleb's reflection - overall, I am happy with my progress so far, I completed al
 Travis's reflection
 
 <h1>Problems Encountered</h1>
-we encountered several problems during this first sprint. First, we ran into issues with the repo setup not working to fork back to the clients repo. we fixed this and had confirmed we were good with the current client commits, but during initial feature development, we found out there were missing client commits that we needed. second, we ran into issues getting a Vercel sandbox environment working due to some back-end dependencies. so for right now we have only been able to local-host on individual machines.  
+We encountered several problems during this first sprint. First, we ran into issues with the repo setup not working to fork back to the clients repo. we fixed this and had confirmed we were good with the current client commits, but during initial feature development, we found out there were missing client commits that we needed. Second, we found out testing had to be put on hold for the entire team due to client testing needed for the main construction files. Finally, we ran into issues getting a Vercel sandbox environment working due to some back-end dependencies. so for right now we have only been able to local-host on individual machines.  
 Nick's Problems 
 
-Caleb's Problems - I headed up the vercel playground setup and ran into the dependency issue
+Caleb's Problems - I headed up the vercel playground setup and ran into the dependency issue. other than that, everything was fine with the sprint setup in Jira, estimation points seemed to be about right for the tasks we did get done. the larger stories were broken up into child tasks with multiple contributors for the whole story so I feel that estimation worked out.
 
 Travis's Problems 
 
 <h1>Project Progress</h1>
+We hit about where we were looking to be for the end of this sprint. We had a lot of wiggle room considering one of the main goals of this sprint was testing and tweaking the firebase database. we have new UI component elements that are displaying with static information. 
+
 Nick's Progress
 
-Caleb's Progress
+Caleb's Progress - I have a couple changes I will be recommending for the next sprint, first more focus on breaking up the stories and subtasks down more. I think we were fine with velocity, we just had stories that we were unable to complete due to client changes.
 
 Travis's Progress
 
 <h1>Update of Burndown Chart</h1>
 
-discussion on the chart
+we had a few days at the beginning where we were waiting on new tests from the client, and then again when we were waiting on the new commits from the clients. for the next sprint we will be focusing on getting that burndown chart more staggered throughout the two weeks.
+
 ![sprint1-burndown](https://github.com/nford18/spherical-easel-w24/assets/100630232/f09eba6b-dd9e-48f5-b4f1-8e4ad4bd18c8)
 
 modifications to incomplete tasks
@@ -46,10 +49,12 @@ new tasks for sprint 2
 <h1>Teamwork Reflections</h1>
 Nick's reflection
 
-Caleb's reflection
+Caleb's reflection - having everyone working on a localHost with individual issue branches has been really effective so far. I think we need to be meeting more for the code revisions so that everyone is on the same page. I think as a team we need to improve on communicating what we are working on and when we are busy.
 
 Travis's reflection
 
 <h1>Conclusion</h1>
 discussion on completed items
 closer, etc. normal conclusion stuff
+
+with a rocky first sprint start, I think we finished the sprint well and have a good momentum for getting sprint 2 started.
