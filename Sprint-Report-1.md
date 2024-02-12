@@ -11,6 +11,7 @@ Team goals and how we started
 
 
 <h1>Progress Reflection</h1>
+
 ### Nick's reflection
 
 ### Caleb's reflection
@@ -18,6 +19,7 @@ Team goals and how we started
 ### Travis's reflection
 
 <h1>Problems Encountered</h1>
+
 ### Nick's Problems 
 
 ### Caleb's Problems 
@@ -25,6 +27,7 @@ Team goals and how we started
 ### Travis's Problems 
 
 <h1>Project Progress</h1>
+
 ### Nick's Progress
 
 ### Caleb's Progress
@@ -40,6 +43,7 @@ modifications to incomplete tasks
 new tasks for sprint 2
 
 <h1>Teamwork Reflections</h1>
+
 ### Nick's reflection
 
 ### Caleb's reflection
