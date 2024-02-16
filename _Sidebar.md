@@ -26,4 +26,5 @@
   - [Poster](#poster)
   - [Development Links](https://github.com/nford18/spherical-easel-w24/wiki/Document-Links)
   - [Initial Meeting Agenda](https://docs.google.com/document/d/1nLnYDjjc2yVIXSMZ7s_pDl2o1vfRdzOTdReH4ndbLto/edit#heading=h.8i66q8ocaq5l)
+  - [Project Notes/Questions](https://docs.google.com/document/d/1p4MKYoY-RBhxwp6GNRcHFpw7Vosg-9kpdG7P-JsbSSE/edit)
 
