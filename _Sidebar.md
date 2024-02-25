@@ -12,7 +12,6 @@
   - [Feasibility Study](https://docs.google.com/document/d/1kfshGOxoKy6zc-datUYcSs6PWQMFBTiwf517FAaF8cs/edit)
   - [Feasibility Presentation](https://docs.google.com/presentation/d/1trP280mnKGdEGp0-_qLVWMu7ash3fZ6g-CfHeR4BehM/edit#slide=id.p)
   - [Sprint 1 Report](Sprint-Report-1)
-  - [Sprint 2 Report](#sprint-2-report)
   - [Sprint 2 Presentation](#sprint-2-presentation)
   - [Sprint 3 Report](#sprint-3-report)
   - [Sprint 3 Presentation](#sprint-3-presentation)
