@@ -12,7 +12,7 @@
   - [Feasibility Study](https://docs.google.com/document/d/1kfshGOxoKy6zc-datUYcSs6PWQMFBTiwf517FAaF8cs/edit)
   - [Feasibility Presentation](https://docs.google.com/presentation/d/1trP280mnKGdEGp0-_qLVWMu7ash3fZ6g-CfHeR4BehM/edit#slide=id.p)
   - [Sprint 1 Report](Sprint-Report-1)
-  - [Sprint 2 Presentation](https://docs.google.com/presentation/d/13fNfLTW_IqKxoFmqF5d0ahIPjoaZbbtE8yQDLeF6Zw/edit#slide=id.g2bc59575d73_0_274))
+  - [Sprint 2 Presentation](https://docs.google.com/presentation/d/13fNfLTW_IqKxoFmqF5d0ahIPjo-aZbbtE8yQDLeF6Zw/edit#slide=id.g2bc59575d73_0_274)
   - [Sprint 3 Report](#sprint-3-report)
   - [Sprint 3 Presentation](#sprint-3-presentation)
 
