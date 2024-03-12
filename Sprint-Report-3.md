@@ -45,6 +45,9 @@ With the shorter sprint week and being late in setting up the sprint (we had to 
 
 ![sprint1-burndown](https://github.com/nford18/spherical-easel-w24/assets/100630232/f09eba6b-dd9e-48f5-b4f1-8e4ad4bd18c8)
 
+![sprint3-burndown](https://github.com/nford18/spherical-easel-w24/assets/100630232/4a2e1d53-8193-4699-8177-2e882b123297)
+
+
 <h1>Teamwork Reflections</h1>
 Nick thinks team communication has gotten better over the past two sprints. The team has restructured the client meeting schedule to make sure any big questions the team has, get answered. This has improved what the team can get out of the meetings.
 <br><br>
