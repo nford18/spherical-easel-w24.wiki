@@ -43,8 +43,6 @@ Travis has created multiple functions that will delete and change data in Fireba
 <h1>Update of Burndown Chart</h1>
 With the shorter sprint week and being late in setting up the sprint (we had to confirm what work could be completed in the shorter sprint), we had some issues with achieving a solid burn down chart. We are happy though with the progress shown.
 
-![sprint1-burndown](https://github.com/nford18/spherical-easel-w24/assets/100630232/f09eba6b-dd9e-48f5-b4f1-8e4ad4bd18c8)
-
 ![sprint3-burndown](https://github.com/nford18/spherical-easel-w24/assets/100630232/4a2e1d53-8193-4699-8177-2e882b123297)
 
 
