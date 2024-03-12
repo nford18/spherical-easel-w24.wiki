@@ -2,7 +2,6 @@ Prepared by: Nick Ford, Caleb Roe, Travis Johnson
 
 <h1>Intended Progress</h1>
 For Sprint 3, we had two goals: finish up UI components, and add some more backend features for starring and unstarring constructions. We also wanted to focus on cleaning up the database further for future feature testing.
-
 <br><br>
 Nick planned to work through adding the starredConstructions array to user profiles and update any references to UserProfiles to let the user keep track of constructions that they like.
 <br><br>
@@ -12,7 +11,6 @@ Travis planned to work on the function that would handle staring and unstaring c
 
 <h1>Progress Reflection</h1>
 Overall, each individual was able to complete either all or most of their slated tickets for this shorter sprint. We had several good meetings with our clients during this sprint where we were able to get clear guidance on starting the next batch of features.
-
 <br><br>
 Nick did not get everything done that he had planned, but it was a very busy week. He had multiple exams and projects to finish this week. He updated the interface and started amending the references to the interface. With this also being a 1-week sprint, Nick feels okay about his progress.
 <br><br>
@@ -22,7 +20,6 @@ Travis got most of what he planned done. He still needs to test the function tha
 
 <h1>Problems Encountered</h1>
 We didn't encounter many problems during this sprint. All of the tickets had well defined work or previous research attached from sprint 2. the closest thing to a problem was simply time constraints of the sprint, some of the planned tickets were simply too complex to finish in one week.
-
 <br><br>
 Nick did not encounter any programming problems. The only problem was the lack of time due to other classes and the short sprint.
 <br><br>
@@ -32,7 +29,6 @@ Travis encountered similar problems as Nick with time constraints.
 
 <h1>Project Progress</h1>
 We were able to hit all major milestones for where we wanted to be at this point in the project. Overall, the requirements have moved a bit since the first sprint and with a lack of testing availability, we are at the development stage where a lot of the future work will entail more back-end functions. There is more uncertainty across the team whether our newly built code will perform as expected within the already established code base, especially when we have already encountered bugs or unexplained code behavior that has required additional work to understand.
-
 <br><br>
 Nick has added the array field for the tracking users' starred constructions and started fixing the related references. Nick is a little worried about the team's overall progress toward its end-goals for the project.
 <br><br>
@@ -42,7 +38,7 @@ Travis has created multiple functions that will delete and change data in Fireba
 
 <h1>Update of Burndown Chart</h1>
 With the shorter sprint week and being late in setting up the sprint (we had to confirm what work could be completed in the shorter sprint), we had some issues with achieving a solid burn down chart. We are happy though with the progress shown.
-
+<br><br>
 ![sprint3-burndown](https://github.com/nford18/spherical-easel-w24/assets/100630232/4a2e1d53-8193-4699-8177-2e882b123297)
 
 
