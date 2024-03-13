@@ -19,7 +19,7 @@ Caleb was able to complete all the critical tickets, but he was unable to comple
 Travis got most of what he planned done. He still needs to test the function that he created but other than that he completed the other task for deleting all the public constructions. With the short sprint and midterms during this period Travis believes he put forth a solid effort. even so, Caleb is happy with his progress on this sprint.
 
 <h1>Problems Encountered</h1>
-We didn't encounter many problems during this sprint. All of the tickets had well defined work or previous research attached from sprint 2. the closest thing to a problem was simply time constraints of the sprint, some of the planned tickets were simply too complex to finish in one week.
+We didn't encounter many problems during sprint 3. All of the tickets had well defined work or previous research attached from sprint 2. The closest problem was one of time constraints; some of the planned tickets were simply too complex to reasonably finish in one week.
 <br><br>
 Nick did not encounter any programming problems. The only problem was the lack of time due to other classes and the short sprint.
 <br><br>
@@ -37,7 +37,7 @@ Caleb primarily worked on finished up the UI buttons critical for future feature
 Travis has created multiple functions that will delete and change data in Firebase. Travis believes that the project has gone well so far, but the lack of testing he has been able to do has provided a little uncertainty with the functionality. 
 
 <h1>Update of Burndown Chart</h1>
-With the shorter sprint week and being late in setting up the sprint (we had to confirm what work could be completed in the shorter sprint), we had some issues with achieving a solid burn down chart. We are happy though with the progress shown.
+With the shorter sprint week and being late in setting up the sprint (we had to confirm what work could be completed in the shorter sprint), we had some issues with achieving a solid burn down chart. We are generally happy though with the progress shown.
 
 ![sprint3-burndown](https://github.com/nford18/spherical-easel-w24/assets/100630232/4a2e1d53-8193-4699-8177-2e882b123297)
 
@@ -50,4 +50,4 @@ Caleb is happy with the improved communication seen with the clients and team du
 Travis believes that the team has much more meaningful meetings with the clients and also as a group itself. The team has made okay progress on the project, but great progress on the team communication side. 
 
 <h1>Conclusion</h1>
-Reflecting on Sprint 3, we have seen growth with the communication for both clients and teammates. The progress has still been shakey at times due to missed client information or roadblocks with the existing code-base. Given that, we as a team are still confident in our progress, and are still on track with planned development features for the two remaining sprints. We will need to remain cautious during the next spring as we tackle more of the back-end features that need more interaction with client code. Our lack of ability to test means we cannot afford to spend time on features that we cannot adequately prove are working as intended at the end of the semester. 
+Reflecting on Sprint 3, we have seen growth with the communication for both clients and teammates. The progress has still been shaky at times due to missed client information or roadblocks with the existing code-base. Given that, we as a team are still confident in our progress, and are still on track with planned development features for the two remaining sprints. We will need to remain cautious during the next spring as we tackle more of the back-end features that need more interaction with client code. Our lack of ability to test means we cannot afford to spend time on features that we cannot adequately prove are working as intended at the end of the semester. 
