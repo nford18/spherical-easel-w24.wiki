@@ -1,25 +1,31 @@
 Prepared by: Nick Ford, Caleb Roe, Travis Johnson
 
 <h1>Intended Progress</h1>
-For Sprint 3, we had two goals: finish up UI components, and add some more backend features for starring and unstarring constructions. We also wanted to focus on cleaning up the database further for future feature testing.
+Sprint 5 planned goals were: 
+
 <br><br>
-Nick planned to work through adding the starredConstructions array to user profiles and update any references to UserProfiles to let the user keep track of constructions that they like.
+Nick planned to 
+
 <br><br>
-Caleb planned on finishing the Ui enhancements with the construction option buttons, as well as researching the issues encountered with creating a vercel playground instance. Finally, he was going to continue working on the starred construction list creation feature as time allowed.
+Caleb planned on 
+
 <br><br>
-Travis planned to work on the function that would handle staring and unstaring constructions that would implement the function that Nick created. Along with this he planned on deleting all of the public constructions from the Firebase database. 
+Travis planned to work on 
 
 <h1>Progress Reflection</h1>
-Overall, each individual was able to complete either all or most of their slated tickets for this shorter sprint. We had several good meetings with our clients during this sprint where we were able to get clear guidance on starting the next batch of features.
+Overall...
+
 <br><br>
-Nick did not get everything done that he had planned, but it was a very busy week. He had multiple exams and projects to finish this week. He updated the interface and started amending the references to the interface. With this also being a 1-week sprint, Nick feels okay about his progress.
+Nick did 
+
 <br><br>
-Caleb was able to complete all the critical tickets, but he was unable to complete all of his planned work. He came down with the flu during the later half of the sprint and was out sick for most of the following week, which impeded his ability to do extra work over spring break. the shorter sprint was a challenge to coordinate due to tickets being fairly complex for a one week turnaround.
+Caleb was able to 
+
 <br><br>
-Travis got most of what he planned done. He still needs to test the function that he created but other than that he completed the other task for deleting all the public constructions. With the short sprint and midterms during this period Travis believes he put forth a solid effort. even so, Caleb is happy with his progress on this sprint.
+Travis got most of
 
 <h1>Problems Encountered</h1>
-We didn't encounter many problems during sprint 3. All of the tickets had well defined work or previous research attached from sprint 2. The closest problem was one of time constraints; some of the planned tickets were simply too complex to reasonably finish in one week.
+We encounter many problems during sprint 3. All of the tickets had well defined work or previous research attached from sprint 2. The closest problem was one of time constraints; some of the planned tickets were simply too complex to reasonably finish in one week.
 <br><br>
 Nick did not encounter any programming problems. The only problem was the lack of time due to other classes and the short sprint.
 <br><br>
