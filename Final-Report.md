@@ -102,16 +102,21 @@ management of the development process.
 and within a reasonable time.
 8.03. Improve their ability to produce accurate, informative, and well-written documentation
 <br>
+
 # Teamwork Reflection
 <br>
 Teamwork was crucial to the project's success, with roles assigned to leverage each member's strengths effectively. Communication improvements and structured project management practices contributed to overcoming challenges and achieving project milestones​
 <br>
+
 Nick Reflection:
 <br>
+
 Travis Reflection:
 <br>
-Caleb Reflection:
+
+Calebs Reflection:
 <br>
+
 # Conclusion
 <br>
 description: State here an objective assessment of lessons learned, major difficulties encountered, things you wish you had done differently, and any opportunities you see for further work to enhance and/or extend your system. What specific knowledge and/or disciplines/methodologies, etc. were key to the team’s success? E.g., scrums, project management software, frequency of meetings, a shared vision, version control, etc. What do you wish you would have known (either technical or soft skills) before tackling a project of this size and scope? In other words, how could the CS curriculum better prepare you for the capstone? What should you have pad more attention to?
