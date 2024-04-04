@@ -6,6 +6,7 @@
   - [Project Video (HD)](#project-video-hd)
   - [Final Report](final-report)
   - [Final Presentation](#final-presentation)
+  - [Poster](https://gvsu365-my.sharepoint.com/:p:/g/personal/roecal_mail_gvsu_edu/EWtaLrHMsaBNuLmVBo2xow4BqpmnqOjY3i6JuPvSNnjP6Q?e=yZWEUB)
 
 **Deliverables**
   - [Prospectus](https://github.com/gvsucis/w24-spherical-easel/wiki/Prospectus)
@@ -24,7 +25,6 @@
 
 **Miscellaneous**
   - [Group Meetings Notes](#group-meetings-notes)
-  - [Poster](#poster)
   - [Development Links](https://github.com/nford18/spherical-easel-w24/wiki/Document-Links)
   - [Initial Meeting Agenda](https://docs.google.com/document/d/1nLnYDjjc2yVIXSMZ7s_pDl2o1vfRdzOTdReH4ndbLto/edit#heading=h.8i66q8ocaq5l)
   - [Project Notes/Questions](https://docs.google.com/document/d/1p4MKYoY-RBhxwp6GNRcHFpw7Vosg-9kpdG7P-JsbSSE/edit)
