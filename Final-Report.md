@@ -78,7 +78,6 @@ Caleb:
 The project was guided by the principles of ensuring software reliability, usability, and security. The team actively worked to understand specifications, conducted thorough testing, and credited previous work, aligning with the ethical standards outlined in the prospectus​
 <br>
 ## Principle 1: PUBLIC
-<br>
 
 ### 1.01. Accept full responsibility for their own work.
 <br>
