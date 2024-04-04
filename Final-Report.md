@@ -123,12 +123,13 @@ description: State here an objective assessment of lessons learned, major diffic
 <br>
 The development of Spherical Easel highlighted the importance of clear communication, effective project management, and ethical considerations in software development. The project demonstrated significant technical achievements in creating an interactive tool for spherical geometry education, with opportunities for further enhancements and features​
 <br><br>
+
 ### Major Challenges Encountered
-
 <br><br>
+
 ### Future Work
-
 <br><br>
+
 ### Keys to Success
 
 
