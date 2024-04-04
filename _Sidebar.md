@@ -4,7 +4,7 @@
 **Final Deliverables**
   - [Project Video (YouTube Format)](#project-video-youtube-format)
   - [Project Video (HD)](#project-video-hd)
-  - [Final Report](#final-report)
+  - [Final Report](final-report)
   - [Final Presentation](#final-presentation)
 
 **Deliverables**
