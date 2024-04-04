@@ -77,13 +77,14 @@ Caleb:
 
 The project was guided by the principles of ensuring software reliability, usability, and security. The team actively worked to understand specifications, conducted thorough testing, and credited previous work, aligning with the ethical standards outlined in the prospectus​
 <br>
-### Principle 1: PUBLIC
+## Principle 1: PUBLIC
 <br>
 1.01. Accept full responsibility for their own work.
 <br>
 We handled individual work with contributions through Github's commits and through clear delineation of work within Jira sprint tasks and issues.
 <br>
-### Principle 3: PRODUCT
+
+## Principle 3: PRODUCT
 <br>
 3.07. Strive to fully understand the specifications for software on which they work.
 <br>
@@ -93,7 +94,8 @@ we looked at publicly available tutorials, software documentation, and forums to
 <br>
 we created UI tests and ran extensive debugging and database review to ensure new features had been thoroughly tested within the limits allowed during each sprint. we also dedicated sprint 5 to be a testing sprint to ensure proper scaling and data load would be successful.
 <br>
-### Principle 7: COLLEAGUES
+
+## Principle 7: COLLEAGUES
 <br>
 7.03. Credit fully the work of others and refrain from taking undue credit.
 <br>
@@ -104,7 +106,7 @@ sprint issues and commit history maintained accuracy on individual work done thr
 during each sprint completion, we evaluated each others code before branch merges. we also enabled secondary reviews for all commits to main and met regularly to go over individual development progress during each sprint.
 <br>
 
-Principle 8: SELF
+## Principle 8: SELF
 <br>
 8.01. Further their knowledge of developments in the analysis, specification, design,
 development, maintenance and testing of software and related documents, together with the
@@ -123,7 +125,6 @@ We created meaningful sprint backlogs and reflected at the end of each sprint to
 <br>
 we created reports each sprint highlighting all changes and new features made as well as created code comments and clear documentation within the codebase.
 <br>
-
 
 # Teamwork Reflection
 <br>
