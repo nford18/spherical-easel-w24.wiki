@@ -48,6 +48,7 @@ Our burn-down chart is primarily smaller testing tasks that we were able to pick
 
 ![sprint3-burndown](https://github.com/nford18/spherical-easel-w24/assets/100630232/4a2e1d53-8193-4699-8177-2e882b123297)
 
+take a screenshot of the burndown chart, and copy into the edited window for the report, then replace the existing link in the parenthesis above with the new github link
 
 <h1>Teamwork Reflections</h1>
 Nick thinks 
