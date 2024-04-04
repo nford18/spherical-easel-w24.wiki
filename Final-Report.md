@@ -25,6 +25,79 @@ Simultaneously, the application beckons users to contribute to a growing reposit
 
 The system's organization – an architectural marvel in its own right – can be encapsulated in a schematic overview, akin to the provided example (Figure 1). It delineates the flow of interaction from the initial user engagement to the sophisticated backend processes that support the application's multifaceted functionalities.
 
-Figure 1: System Overview
+Figure 1: System Overview (we need a systems diagram that fully covers the users, the website, and the backend data flow for the different features/firebase CRUD operations
 
 The system overview diagram for "Spherical Easel" mirrors the clarity and systematic precision seen in the provided example. It encapsulates the user's interaction with the web interface, the subsequent data flow through the Firebase backend, and the ultimate manifestation of the user's work in both the private and shared spaces of the application. This interconnected framework not only ensures the fluid operation of the platform but also symbolizes the harmonious integration of user-centric design with advanced technological capabilities.
+,br.
+# Spherical Easel
+,br.
+## System Overview
+<br>
+Spherical Easel is designed as a web application leveraging Vue.js for the frontend and Firebase for backend services, including authentication and cloud-based storage. The system allows for real-time interaction with geometric constructions on a spherical model.
+<br>
+## Major Components
+<br>
+User Interface: A Vue.js-based interface offering a wide range of tools for creating and interacting with spherical geometrical constructions.
+Database and Backend Services: Utilizes Firebase for user authentication, data storage, and real-time updates.
+Construction Management: Features for creating, saving, sharing, and managing geometric constructions, with a focus on enhancing user engagement through public and private sharing options​
+<br>
+## Technical Highlights
+<br>
+Implemented a nuanced system for managing constructions, including public, private, and starred categorizations, enhancing the user experience in organizing and accessing geometric models​, Enhanced database schema for more efficient storage and retrieval of user constructions​.
+<br>
+## User Engagement and Analytics
+<br>
+Features were added to allow users to star (like) constructions, promoting user interaction and community engagement within the platform. The system also supports exporting constructions in various formats, including animated GIFs, extending the application's usability​
+<br>
+## Technical Growth Areas
+<br>
+The team enhanced their expertise in Vue.js, Firebase, and the application of software engineering principles to a real-world project. Challenges in understanding and expanding the existing codebase were addressed through collaborative problem-solving and incremental development​
+<br>
+Nick:
+<br>
+Travis:
+<br>
+Caleb:
+<br>
+# Software Engineering Code of Ethics and Professional Practice
+<br>
+The project was guided by the principles of ensuring software reliability, usability, and security. The team actively worked to understand specifications, conducted thorough testing, and credited previous work, aligning with the ethical standards outlined in the prospectus​
+### Principle 1: PUBLIC
+1.01. Accept full responsibility for their own work.
+### Principle 3: PRODUCT
+3.07. Strive to fully understand the specifications for software on which they work.
+3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
+### Principle 7: COLLEAGUES
+7.03. Credit fully the work of others and refrain from taking undue credit.
+7.04. Review the work of others in an objective, candid, and properly-documented way.
+Principle 8: SELF
+8.01. Further their knowledge of developments in the analysis, specification, design,
+development, maintenance and testing of software and related documents, together with the
+management of the development process.
+8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost
+and within a reasonable time.
+8.03. Improve their ability to produce accurate, informative, and well-written documentation
+<br>
+# Teamwork Reflection
+Teamwork was crucial to the project's success, with roles assigned to leverage each member's strengths effectively. Communication improvements and structured project management practices contributed to overcoming challenges and achieving project milestones​
+Nick Reflection:
+<br>
+Travis Reflection:
+<br>
+Caleb Reflection:
+<br>
+# Conclusion
+description: State here an objective assessment of lessons learned, major difficulties encountered, things you wish you had done differently, and any opportunities you see for further work to enhance and/or extend your system. What specific knowledge and/or disciplines/methodologies, etc. were key to the team’s success? E.g., scrums, project management software, frequency of meetings, a shared vision, version control, etc. What do you wish you would have known (either technical or soft skills) before tackling a project of this size and scope? In other words, how could the CS curriculum better prepare you for the capstone? What should you have pad more attention to?
+<br>
+The development of Spherical Easel highlighted the importance of clear communication, effective project management, and ethical considerations in software development. The project demonstrated significant technical achievements in creating an interactive tool for spherical geometry education, with opportunities for further enhancements and features​
+### Major Challenges Encountered'
+<br>
+### Future Work
+<br>
+### Keys to Success
+
+
+
+
+
+
