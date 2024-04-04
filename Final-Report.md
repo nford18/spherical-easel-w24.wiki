@@ -28,9 +28,9 @@ The system's organization – an architectural marvel in its own right – can b
 Figure 1: System Overview (we need a systems diagram that fully covers the users, the website, and the backend data flow for the different features/firebase CRUD operations
 
 The system overview diagram for "Spherical Easel" mirrors the clarity and systematic precision seen in the provided example. It encapsulates the user's interaction with the web interface, the subsequent data flow through the Firebase backend, and the ultimate manifestation of the user's work in both the private and shared spaces of the application. This interconnected framework not only ensures the fluid operation of the platform but also symbolizes the harmonious integration of user-centric design with advanced technological capabilities.
-,br.
+<br>
 # Spherical Easel
-,br.
+<br>
 ## System Overview
 <br>
 Spherical Easel is designed as a web application leveraging Vue.js for the frontend and Firebase for backend services, including authentication and cloud-based storage. The system allows for real-time interaction with geometric constructions on a spherical model.
