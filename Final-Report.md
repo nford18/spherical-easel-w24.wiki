@@ -12,3 +12,6 @@ At its core, "Spherical Easel" is supported by a Firebase backend infrastructure
 A significant aspect of "Spherical Easel" is its emphasis on user engagement and interactivity. The platform enables users to 'star' constructions, promoting a communal and interactive learning experience. Moreover, it introduces the capability to export constructions in multiple formats, expanding the avenues through which users can share and present their work. This feature is particularly noteworthy for educators and students alike, providing a versatile tool for instructional purposes.
 
 In summary, "Spherical Easel" stands as a pioneering application in the educational technology landscape, offering an unparalleled resource for exploring spherical geometry. Through its combination of a user-friendly interface, robust backend support, and interactive features, it not only simplifies complex geometric concepts but also enhances the overall learning journey, making it an invaluable asset for both educators and learners.
+<br>
+# Introduction
+
