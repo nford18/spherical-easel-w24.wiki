@@ -4,7 +4,7 @@ Prepared by: Nick Ford, Caleb Roe, Travis Johnson
 Sprint 5 planned goals were: Testing the functions created during sprint 4, resolve continued bugs and errors seen with local deployment, and starting the final project material.
 
 <br><br>
-Nick planned to 
+Nick planned to finish the task left over from the last sprint, complete a smaller database cleaning task, and get a start on final sprint deliverables.
 
 <br><br>
 Caleb planned on completing testing with the starred construction instance, testing the list item filters and filters for displaying the item option buttons, and starting on the final poster material and report.
