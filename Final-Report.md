@@ -66,11 +66,9 @@ The team enhanced their expertise in Vue.js, Firebase, and the application of so
 Nick:
 <br>
 
-Travis: Travis mastered creating asynchronous functions using TypeScript to manage data in Firebase for Spherical Easel's backend. His contributions include implementing user management features, secure authentication, and optimizing data storage. Travis also enhanced the database schema for better organization.
+Travis: Travis's technical growth spanned Vue.js, Firebase, and software engineering practices, addressing challenges collaboratively. Travis mastered creating asynchronous functions using TypeScript to manage data in Firebase for Spherical Easel's backend. His contributions include implementing user management features, secure authentication, and optimizing data storage. Travis also helped enhance the database schema for better organization.
 
 In teamwork, Travis ensured effective communication and collaboration, guiding the team to overcome challenges and meet milestones. He upheld software engineering principles, emphasizing reliability, usability, and security through thorough testing and debugging.
-
-Travis's technical growth spanned Vue.js, Firebase, and software engineering practices, addressing challenges collaboratively.
 
 Reflecting on the project, Travis underscores the importance of clear communication and ethical practices. He recognizes areas for improvement, such as understanding Firebase better and enhancing documentation. Overall, the project showcases technical achievements and opportunities for future enhancements.
 <br>
