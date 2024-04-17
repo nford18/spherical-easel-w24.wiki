@@ -7,6 +7,7 @@
   - [Final Report](final-report)
   - [Final Presentation](https://gvsu365-my.sharepoint.com/:p:/g/personal/roecal_mail_gvsu_edu/EfamgyU1i4tDgGsUzM3xnK4BPoQXPLdbtRoF2wUyZu1kUQ?e=QQxagU)
   - [Poster](https://gvsu365-my.sharepoint.com/:p:/g/personal/roecal_mail_gvsu_edu/EWtaLrHMsaBNuLmVBo2xow4BqpmnqOjY3i6JuPvSNnjP6Q?e=yZWEUB)
+  - [Title and Abstract](https://docs.google.com/document/d/14vXkj9lYTuuhOaGjc3CeIuiTZQq0UPty/edit?usp=sharing&ouid=109254479191474113909&rtpof=true&sd=true)
 
 **Deliverables**
   - [Prospectus](https://github.com/gvsucis/w24-spherical-easel/wiki/Prospectus)
