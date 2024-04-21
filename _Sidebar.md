@@ -30,4 +30,5 @@
   - [Initial Meeting Agenda](https://docs.google.com/document/d/1nLnYDjjc2yVIXSMZ7s_pDl2o1vfRdzOTdReH4ndbLto/edit#heading=h.8i66q8ocaq5l)
   - [Project Notes/Questions](https://docs.google.com/document/d/1p4MKYoY-RBhxwp6GNRcHFpw7Vosg-9kpdG7P-JsbSSE/edit)
   - [Construction Management Doc](https://docs.google.com/document/d/1YmkboGdf08wSC_dccf31A5BAVSAFfZfVI1ERu3JtNI0/edit)
+  - [To-do List for Clients](https://docs.google.com/document/d/1YmkboGdf08wSC_dccf31A5BAVSAFfZfVI1ERu3JtNI0/edit)
 
