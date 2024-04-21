@@ -29,5 +29,5 @@
   - [Development Links](https://github.com/nford18/spherical-easel-w24/wiki/Document-Links)
   - [Initial Meeting Agenda](https://docs.google.com/document/d/1nLnYDjjc2yVIXSMZ7s_pDl2o1vfRdzOTdReH4ndbLto/edit#heading=h.8i66q8ocaq5l)
   - [Project Notes/Questions](https://docs.google.com/document/d/1p4MKYoY-RBhxwp6GNRcHFpw7Vosg-9kpdG7P-JsbSSE/edit)
-  - [Construction Management Doc](https://docs.google.com/document/d/11MvNvyuwuwQekAMGKZKCk0rnSo6bP6cx4-llKGxQ7fU)
+  - [Construction Management Doc](https://docs.google.com/document/d/1YmkboGdf08wSC_dccf31A5BAVSAFfZfVI1ERu3JtNI0/edit)
 
