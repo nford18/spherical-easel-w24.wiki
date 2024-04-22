@@ -125,7 +125,7 @@ Teamwork was crucial to the project's success, with roles assigned to leverage e
 # Conclusion
 <br>
 As the semester concludes, our team reflects on the development of Spherical Easel not just as a technical endeavor but as a significant growth opportunity in managing and executing a large-scale software project. We successfully expanded the application’s functionality by integrating key features such as user authentication, enhanced sharing capabilities, and versatile export options. These enhancements not only elevated the interactivity and educational value of the application but also provided us with hands-on experience in evolving a sophisticated digital tool within a real-world context.
-
+<br>
 Throughout the project, we employed Agile methodologies with an emphasis on flexibility, iterative development, and regular feedback. This approach was instrumental in navigating the complexities of the project and adapting to unexpected challenges. Agile practices helped us maintain momentum and coherence in our development process, ensuring that each feature was aligned with user needs and project objectives.
 
 Working within this framework, our team learned the importance of division of labor, continuous communication, and iterative testing to handle the expansive scope of Spherical Easel. These experiences underscored the need for more practical exposure to large projects in our CS curriculum. Had we possessed earlier experience with projects of this magnitude, we might have approached the initial phases of 'Spherical Easel' with greater efficacy and foresight.
