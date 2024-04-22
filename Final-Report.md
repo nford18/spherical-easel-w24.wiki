@@ -119,7 +119,7 @@ we created reports each sprint highlighting all changes and new features made as
 
 # Teamwork Reflection
 <br>
-Teamwork was crucial to the project's success, with roles assigned to leverage each member's strengths effectively. Communication improvements and structured project management practices contributed to overcoming challenges and achieving project milestones​
+Teamwork was crucial to the project's success, with roles assigned to leverage each member's strengths effectively. Communication improvements and structured project management practices contributed to overcoming challenges and achieving project milestones​. throughout the semester, we had weekly meetings with our sponsors, and any extra meetings with group mates as needed. Even though we had a good schedule to meet, we struggled at the beginning to communicate effectively and share concerns and growth areas we were dealing with in regards to limitations with our knowledge. We managed the project well through Jira's management software, and utilized discord and slack for communication channels outside of meetings. We feel that our initial planning stage was critical in completing this project on time and delivering a solid product back to the sponsors. While the team struggled to maintain distinct areas of tasks based on skill set, we overall were able to come together to complete features and tasks on time within the VueJs and Firebase framework. We feel strongly that to succeed on a capstone project, a team must have clear structure to hold each other accountable, and be honest and clear when communicating to each other and to their sponsors at all stages of the project.
 <br>
 
 # Conclusion
