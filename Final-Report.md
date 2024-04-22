@@ -23,7 +23,8 @@ The application’s data management capabilities are robust, utilizing Firebase 
 
 The functionality and systematic organization of 'Spherical Easel' are further detailed in the accompanying system overview diagram (Figure 1). This diagram illustrates the comprehensive data flow from the user interface through the Firebase back-end, highlighting how the application manages user interactions, data storage, and community features within a secure and efficient framework.
 
-Figure 1: System Overview (we need a systems diagram that fully covers the users, the website, and the back-end data flow for the different features/firebase CRUD operations
+![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/5503e424-558c-4b72-8bec-1f46bc055e7a)
+Figure 1: System Overview
 
 The system overview diagram for "Spherical Easel" mirrors the clarity and systematic precision seen in the provided example. It encapsulates the user's interaction with the web interface, the subsequent data flow through the Firebase backend, and the ultimate manifestation of the user's work in both the private and shared spaces of the application. This interconnected framework not only ensures the fluid operation of the platform but also symbolizes the harmonious integration of user-centric design with advanced technological capabilities.
 <br>
