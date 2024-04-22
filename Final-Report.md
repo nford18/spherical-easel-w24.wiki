@@ -60,10 +60,6 @@ Features were added to allow users to star (like) constructions, promoting user 
 
 ## Technical Growth Areas
 <br>
-
-The team enhanced their expertise in Vue.js, Firebase, and the application of software engineering principles to a real-world project. Challenges in understanding and expanding the existing codebase were addressed through collaborative problem-solving and incremental development​
-<br>
-
 Nick:
 <br>
 
@@ -74,7 +70,9 @@ In teamwork, Travis ensured effective communication and collaboration, guiding t
 Reflecting on the project, Travis underscores the importance of clear communication and ethical practices. He recognizes areas for improvement, such as understanding Firebase better and enhancing documentation. Overall, the project showcases technical achievements and opportunities for future enhancements.
 <br>
 
-Caleb:
+Caleb: I came into this capstone project with a lot of experience already with Vuejs and Firebase. I wanted to grow my understanding and experience using a testing framework, but due to shifts in goals from our sponsors, I was unable to work on that. I also wanted to learn more about 3D web modeling and website hosting. With the limitations for testing this project, I focused on growing in managing a development project as team lead: assigning tasks, managing the workflow each sprint, writing the documentation and material, and lending my skills to develop a lot of the new Firebase connections and front end features. Throughout this process I became more confident in my abilities to lead in these areas and I feel happy with the completion of my responsibilities as well as my ability to take on extra work during sprints where the groups time was limited. 
+
+I also feel satisfied with my personal growth as a developer working on this existing code base, having gained more experience researching and troubleshooting new processes within the project that I had limited knowledge of before. I was able to share this knowledge with my teammates and helped quicken the learning process for them. Coming into this project, I had a lot of experience with writing reports and documentation, but had very few opportunities to present my work in a public peer reviewed setting, which really helped me understand the process for doing so and increased my appreciated for developers who have consistent projects they are developing and presenting in their careers.
 <br>
 
 # Software Engineering Code of Ethics and Professional Practice
