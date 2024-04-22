@@ -124,9 +124,9 @@ Teamwork was crucial to the project's success, with roles assigned to leverage e
 
 # Conclusion
 <br>
-description: State here an objective assessment of lessons learned, major difficulties encountered, things you wish you had done differently, and any opportunities you see for further work to enhance and/or extend your system. What specific knowledge and/or disciplines/methodologies, etc. were key to the team’s success? E.g., scrums, project management software, frequency of meetings, a shared vision, version control, etc. What do you wish you would have known (either technical or soft skills) before tackling a project of this size and scope? In other words, how could the CS curriculum better prepare you for the capstone? What should you have pad more attention to?
-<br>
-The development of Spherical Easel highlighted the importance of clear communication, effective project management, and ethical considerations in software development. The project demonstrated significant technical achievements in creating an interactive tool for spherical geometry education, with opportunities for further enhancements and features​
+For our team, the development of Spherical Easel this semester provided significant technical challenges, but also provided invaluable lessons in the realms of teamwork, project management, and software development ethics. Throughout the project, our team successfully enhanced the existing framework by incorporating new features such as user authentication, enhanced sharing capabilities, and expanded export options, which significantly improved the interactivity and educational value of the application.
+
+From a curriculum perspective, this project highlighted the need for a stronger emphasis on practical, hands-on experience with project management tools and techniques in the CS curriculum. Understanding these aspects earlier could have better prepared us for the scope and demands of such a comprehensive project. Additionally, enhanced modules on collaborative tools and real-world software development practices would be beneficial for future students embarking on similar capstone projects.
 <br><br>
 
 ### Major Challenges Encountered
