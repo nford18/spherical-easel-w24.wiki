@@ -12,9 +12,9 @@ At its core, Spherical Easel is supported by a Firebase back-end infrastructure,
 Beyond its educational prowess, Spherical Easel is designed with collaboration in mind. Through a robust Firebase back-end, it facilitates an interactive community where users can share, comment on, and learn from each other’s constructions. Spherical Easel is an indispensable tool for educators looking to enrich their teaching and students eager to expand their mathematical horizons. 
 <br>
 # Introduction
-<br>
+
 Spherical geometry offers a unique perspective on the shapes and forms that differ markedly from flat, Euclidean surfaces, presenting unique challenges in understanding and application. 'Spherical Easel' directly addresses these challenges with an innovative web application that enables interactive learning and exploration in this specialized field. This platform not only assists students and researchers in visualizing spherical concepts but also provides an array of practical tools for constructing and manipulating these geometries.
-<br>
+<br><br>
 Upon accessing 'Spherical Easel', users immediately encounter an intuitive interface that allows them to view and create spherical constructions without the need for logging in. This open access is designed to encourage exploration and immediate engagement with the core functionalities of the application, making it an accessible educational tool for anyone interested in spherical geometry.
 
 For users seeking deeper interaction and personalization, 'Spherical Easel' includes a secure authentication process. Once logged in, users can manage their own list of constructions, collaborate with others by starring or copying shared constructions, and maintain their account details, enhancing the educational and collaborative features of the platform. This authentication is supported by a Firebase-powered back-end, which ensures user data is securely handled and provides a personalized workspace for each user.
