@@ -76,7 +76,10 @@ Star/Unstar: Among the key features requested by our sponsors, the addition of s
 <br>
 
 ## Technical Growth Areas
-Nick:
+Nick: Coming into this project, I did not have any experience with Firebase, Vue.js, or TypeScript. My role in this project quickly evolved into mainly backend work. As such, I did not gain much experience with Vue.js, but I worked with Firebase and TypeScript a lot. Receiving instruction on Firebase in my mobile app development class helped me wrap my head around the structure. Analyzing existing code for Firebase references and document and collection accesses helped immensely in learning how to accomplish those ideas in TypeScript. As for TypeScript experience, my previous knowledge of JavaScript helped me get my foot in the door since they are fairly similar in syntax. Using the existing project code to figure out the differences was my main source of learning. I now feel comfortable writing in TypeScript enough to work on future large projects that use it.
+
+
+The project's testing framework was updated just before we started working. Due to this, we could not use the creation of unit tests to get a baseline understanding of the codebase. All understanding we gained on the project's structure and execution was from trial and error on our own. However, this difficult start to the project gave us all good experience with attempting to understand a large codebase quickly and completely. This will surely benefit us in our careers to come.
 
 
 Travis: My journey in learning and growing technically involved Vue.js, Firebase, and software engineering. Together, we tackled challenges and learned collaboratively. Specifically, I delved into creating asynchronous functions with TypeScript for managing data in Firebase, contributing to Spherical Easel's backend. My role included implementing user management features and optimizing data storage, while also refining the database schema for better organization.
