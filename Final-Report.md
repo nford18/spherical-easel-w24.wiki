@@ -1,4 +1,4 @@
-### Prepared by: Caleb Roe, Nickolas Ford, Travis Johnson
+### Prepared by: Caleb Roe, Nicholas Ford, Travis Johnson
 <br>
 
 # Abstract
