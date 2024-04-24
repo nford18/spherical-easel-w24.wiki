@@ -52,12 +52,14 @@ Firebase Database: The architecture of the database forms the backbone of the ap
 1. User Collections: This section stores user documents with the document ID matching the user ID. Within each user document, essential information such as user-created constructions, user details (name, role), and starred constructions are stored. 
 
 
-![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/eab3798c-f5cc-464e-9043-e15df92f164f)
+![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/468ac6a2-c8d9-4cd2-a911-76fd40ab4419)
+Figure 2: User Document Structure
 <br><br>
 2. Construction Collection: This collection houses documents representing public constructions. Each document contains information about the construction, including the author and the private document ID.
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/185ff3ed-8897-4ba1-aecb-fd1b33223d63)
+Figure 3: Public Construction Collection Structure
 
 <br><br>
 Interacting with these two collections constitutes the primary focus of our functions. Establishing which collections and documents to update upon invoking a function was crucial in designing the logic for these functions. For example, when starring or unstarring constructions, accessing different parts of the database is necessary, each requiring distinct approaches. Similarly, when converting a construction to private status, access to the public constructions collection is required to delete the corresponding public document. This meticulous management ensures seamless operation and data integrity within the app.
@@ -68,12 +70,14 @@ Sophisticated Construction Management System: Implemented a nuanced system for m
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/67411ef7-5d04-48c8-a409-992883f69881)
+Figure 4: Construction Lists UI
 
 <br>
 Enhanced Database Schema: Developed an optimized database schema to facilitate more efficient storage and retrieval of user constructions. By structuring the database schema in a streamlined manner, data access and manipulation operations are expedited, resulting in improved performance and responsiveness of the application. This enhancement ensures a seamless user experience, even when dealing with large volumes of geometric data, thereby enhancing the overall usability and scalability of the app.
 
 
-![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/77c365f7-682c-45a3-996f-d38f074eee16)
+![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/7f51473e-bd79-4678-96e7-d195f5ee36b6)
+Figure 5: Updates to User and Construction Schema
 <br>
 
 <br>
@@ -85,13 +89,14 @@ User Accounts: This update to the structure of newly created user accounts was p
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/89798963-80f8-4363-81a3-0a534b3052b5)
-
+Figure 6: User Document Fields
 
 <br>
 Star/Unstar: Among the key features requested by our sponsors, the addition of star/unstar functionality demanded a comprehensive understanding and implementation process. This entailed a thorough grasp of the database structure, data retrieval methods, integration of new interface elements, adaptation of views to accommodate additional lists, and establishment of event handling mechanisms, among other intricacies.
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/8bfad93b-2d84-481f-af69-8dbb903c1542)
+Figure 7: New "Star Construction" Button
 <br>
 
 ## Technical Growth Areas
