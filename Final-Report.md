@@ -55,7 +55,7 @@ Implemented a nuanced system for managing constructions, including public, priva
 ## User Engagement and Analytics
 <br>
 
-Features were added to allow users to star (like) constructions, promoting user interaction and community engagement within the platform. The system also supports exporting constructions in various formats, including animated GIFs, extending the application's usability​
+Star/unstar: This was 
 <br>
 
 ## Technical Growth Areas
