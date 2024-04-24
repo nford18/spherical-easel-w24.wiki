@@ -1,4 +1,4 @@
-### Prepared by: Caleb Roe, Nicholas Ford, Travis Johnson
+### Prepared by: Nicholas Ford, Travis Johnson, Caleb Roe
 <br>
 
 # Abstract
@@ -47,7 +47,14 @@ Construction Management: Features for creating, saving, sharing, and managing ge
 <br>
 
 <br>
-Firebase Database: 
+The architecture of the database forms the backbone of the app's functionality. Management of user lists involves leveraging various CRUD commands provided by Firebase. Our project this semester primarily utilizes two key sections of the database:
+<br><br>
+1. User Collections: This section stores user documents with the document ID matching the user ID. Within each user document, essential information such as user-created constructions, user details (name, role), and starred constructions are stored.
+Public 
+<br><br>
+2. Construction Collection: This collection houses documents representing public constructions. Each document contains information about the construction, including the author and the public document ID.
+<br><br>
+Interacting with these two collections constitutes the primary focus of our functions. Establishing which collections and documents to update upon invoking a function was crucial in designing the logic for these functions. For example, when starring or unstarring constructions, accessing different parts of the database is necessary, each requiring distinct approaches. Similarly, when converting a construction to private status, access to the public constructions collection is required to delete the corresponding public document. This meticulous management ensures seamless operation and data integrity within the app.
 <br>
 
 ## Technical Highlights
