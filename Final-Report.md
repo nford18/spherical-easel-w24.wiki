@@ -67,8 +67,7 @@ Travis: Travis's technical growth spanned Vue.js, Firebase, and software enginee
 
 In teamwork, Travis ensured effective communication and collaboration, guiding the team to overcome challenges and meet milestones. He upheld software engineering principles, emphasizing reliability, usability, and security through thorough testing and debugging.
 
-Reflecting on the project, Travis underscores the importance of clear communication and ethical practices. He recognizes areas for improvement, such as understanding Firebase better and enhancing documentation. Overall, the project showcases technical achievements and opportunities for future enhancements.
-<br>
+Reflecting on the project, Travis underscores the importance of clear communication and ethical practices. He recognizes areas for improvement, such as understanding Firebase better and enhancing documentation. Overall, the project showcases technical achievements and opportunities for future enhancements.<br>
 
 Caleb: I came into this capstone project with a lot of experience already with Vuejs and Firebase. I wanted to grow my understanding and experience using a testing framework, but due to shifts in goals from our sponsors, I was unable to work on that. I also wanted to learn more about 3D web modeling and website hosting. With the limitations for testing this project, I focused on growing in managing a development project as team lead: assigning tasks, managing the workflow each sprint, writing the documentation and material, and lending my skills to develop a lot of the new Firebase connections and front end features. Throughout this process I became more confident in my abilities to lead in these areas and I feel happy with the completion of my responsibilities as well as my ability to take on extra work during sprints where the groups time was limited. 
 
