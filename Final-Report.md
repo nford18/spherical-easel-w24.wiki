@@ -55,7 +55,9 @@ Implemented a nuanced system for managing constructions, including public, priva
 ## User Engagement and Analytics
 <br>
 User Accounts: This update to the structure of newly created user accounts was pivotal for testing new functionalities and ensuring consistency in the database. While the overall database structure still requires some refinement, particularly in the renaming of collections, the adjustments made to user accounts were crucial for establishing uniformity and facilitating the utilization of newly integrated star/unstar functionality.
+<br>
 
+<br>
 Star/Unstar: Among the key features requested by our sponsors, the addition of star/unstar functionality demanded a comprehensive understanding and implementation process. This entailed a thorough grasp of the database structure, data retrieval methods, integration of new interface elements, adaptation of views to accommodate additional lists, and establishment of event handling mechanisms, among other intricacies.
 <br>
 
