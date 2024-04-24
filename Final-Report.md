@@ -61,13 +61,12 @@ Features were added to allow users to star (like) constructions, promoting user 
 ## Technical Growth Areas
 <br>
 Nick:
+
 <br>
 
-Travis: My technical growth spanned Vue.js, Firebase, and software engineering practices, addressing challenges collaboratively. I mastered creating asynchronous functions using TypeScript to manage data in Firebase for Spherical Easel's backend. My contributions include implementing user management features, secure authentication, and optimizing data storage. I also helped enhance the database schema for better organization.
+Travis: My journey in learning and growing technically involved Vue.js, Firebase, and software engineering. Together, we tackled challenges and learned collaboratively. Specifically, I delved into creating asynchronous functions with TypeScript for managing data in Firebase, contributing to Spherical Easel's backend. My role included implementing user management features and optimizing data storage, while also refining the database schema for better organization.
 
-In teamwork, I ensured effective communication and collaboration, guiding the team to overcome challenges and meet milestones. I upheld software engineering principles, emphasizing reliability, usability, and security through thorough testing and debugging.
-
-Reflecting on the project, I underscore the importance of clear communication and ethical practices. I recognize areas for improvement, such as understanding Firebase better and enhancing documentation. Overall, the project showcases technical achievements and opportunities for future enhancements.<br>
+Reflecting on this project, I've realized the significance of clear communication and ethical conduct. I acknowledge areas where I can improve, such as deepening my understanding of Firebase and enhancing project documentation. Despite not fulfilling all our wishlist items and facing some challenges with app functionality, this experience was incredibly valuable. It taught me how to contribute meaningfully to a larger project and understand the steps necessary to achieve my goals. If given the chance, I would approach things differently next time, armed with valuable insights for future endeavors. Overall, this project highlights both technical accomplishments and opportunities for growth in the future.<br>
 
 Caleb: I came into this capstone project with a lot of experience already with Vuejs and Firebase. I wanted to grow my understanding and experience using a testing framework, but due to shifts in goals from our sponsors, I was unable to work on that. I also wanted to learn more about 3D web modeling and website hosting. With the limitations for testing this project, I focused on growing in managing a development project as team lead: assigning tasks, managing the workflow each sprint, writing the documentation and material, and lending my skills to develop a lot of the new Firebase connections and front end features. Throughout this process I became more confident in my abilities to lead in these areas and I feel happy with the completion of my responsibilities as well as my ability to take on extra work during sprints where the groups time was limited. 
 
