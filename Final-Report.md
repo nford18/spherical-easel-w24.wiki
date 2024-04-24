@@ -70,6 +70,7 @@ Sophisticated Construction Management System: Implemented a nuanced system for m
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/67411ef7-5d04-48c8-a409-992883f69881)
+
 Figure 4: Construction Lists UI
 
 <br>
@@ -96,6 +97,7 @@ Star/Unstar: Among the key features requested by our sponsors, the addition of s
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/8bfad93b-2d84-481f-af69-8dbb903c1542)
+
 Figure 7: New "Star Construction" Button
 <br>
 
