@@ -40,7 +40,13 @@ Spherical Easel is designed as a web application leveraging Vue.js for the front
 
 ## Major Components
 <br>
+Spherical Constructions: The cornerstone of this app lies in its spherical constructions, which serve as visual representations of spherical geometry. Users can manipulate and interact with these constructions using a multitude of tools available within the app. Upon creating a construction, users are granted the option to save it, with the flexibility to keep it private for personal use or share it publicly for others to explore. Private constructions are stored under the user's profile in a designated section of the database, while public constructions are stored in two locations: within the public constructions collection and also under the user's profile.
 
+Loading saved constructions involves retrieving the list of tools utilized for each construction from the database and rendering them in the view. User engagement with these constructions constitutes the primary focus of the project this semester. The integration of database functionalities, particularly in the context of saving and deleting constructions, has been instrumental in shaping the development and deployment of the app's key features.
+
+<br>
+
+<br>
 User Interface: A Vue.js-based interface offering a wide range of tools for creating and interacting with spherical geometrical constructions.
 Database and Backend Services: Utilizes Firebase for user authentication, data storage, and real-time updates.
 Construction Management: Features for creating, saving, sharing, and managing geometric constructions, with a focus on enhancing user engagement through public and private sharing options​
