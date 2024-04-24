@@ -120,41 +120,40 @@ I also feel satisfied with my personal growth as a developer working on this exi
 # Software Engineering Code of Ethics and Professional Practice
 <br>
 
-The project was guided by the principles of ensuring software reliability, usability, and security. The team actively worked to understand specifications, conducted thorough testing, and credited previous work, aligning with the ethical standards outlined in the prospectus​
+The project was guided by the principles of ensuring software reliability, usability, and security. The team actively worked to understand specifications, conducted thorough testing, and credited previous work, aligning with the ethical standards outlined in the prospectus​.
 <br>
 ## Principle 1: PUBLIC
 ### 1.01. Accept full responsibility for their own work.
-We handled individual work with contributions through Github's commits and through clear delineation of work within Jira sprint tasks and issues.
+We handled individual work with contributions through Github's commits and through the clear distribution of work within Jira sprint tasks and issues.
 <br>
 
 ## Principle 3: PRODUCT
 ### 3.07. Strive to fully understand the specifications for software on which they work.
-we looked at publicly available tutorials, software documentation, and forums to gain knowledge of the systems and software unfamiliar to use throughout the development stages.
+We looked at publicly available tutorials, software documentation, and forums to gain knowledge of the systems and software unfamiliar to use throughout the development stages.
 <br>
 ### 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
-we created UI tests and ran extensive debugging and database review to ensure new features had been thoroughly tested within the limits allowed during each sprint. we also dedicated sprint 5 to be a testing sprint to ensure proper scaling and data load would be successful.
+We created UI tests and ran extensive debugging and database review to ensure new features had been thoroughly tested within the limits allowed during each sprint. We also dedicated sprint 5 to be a testing sprint to ensure proper scaling and data load would be successful.
 <br>
 
 ## Principle 7: COLLEAGUES
 ### 7.03. Credit fully the work of others and refrain from taking undue credit.
-sprint issues and commit history maintained accuracy on individual work done throughout the project ensuring each member had public credit for all work done.
+Sprint issues and commit history maintained accuracy on individual work done throughout the project ensuring each member had public credit for all work done.
 <br>
 ### 7.04. Review the work of others in an objective, candid, and properly-documented way.
-during each sprint completion, we evaluated each others code before branch merges. we also enabled secondary reviews for all commits to main and met regularly to go over individual development progress during each sprint.
+During each sprint completion, we evaluated each others code before branch merges. We also enabled secondary reviews for all commits to main and met regularly to go over individual development progress during each sprint.
 <br>
 
 ## Principle 8: SELF
 ### 8.01. Further their knowledge of developments in the analysis, specification, design, development, maintenance and testing of software and related documents, together with the management of the development process.
-this principal effected the team a lot due to restrictions on utilizing a testing framework during development. the team had to manage testing using only the debugger, expected output test, and UI components. Documentation was achieved through regular code comments and strict adherence to existing coding practices throughout the code-base.
+This principle affected the team a lot due to restrictions on utilizing a testing framework during development. The team had to manage testing using only the debugger, expected output test, and UI components. Documentation was achieved through regular code comments and strict adherence to existing coding practices throughout the codebase.
 <br>
 
-### 8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost
-and within a reasonable time.
+### 8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
 We created meaningful sprint backlogs and reflected at the end of each sprint to ensure changes and setbacks were dealt with quickly and efficiently. We found success through this in staying on target for development.
 <br>
 
-### 8.03. Improve their ability to produce accurate, informative, and well-written documentation
-we created reports each sprint highlighting all changes and new features made as well as created code comments and clear documentation within the codebase.
+### 8.03. Improve their ability to produce accurate, informative, and well-written documentation.
+We created reports each sprint highlighting all changes and new features made as well as created code comments and clear documentation within the codebase.
 <br>
 
 # Teamwork Reflection
