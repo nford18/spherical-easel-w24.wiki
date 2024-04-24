@@ -59,10 +59,14 @@ Interacting with these two collections constitutes the primary focus of our func
 
 ## Technical Highlights
 Sophisticated Construction Management System: Implemented a nuanced system for managing constructions, offering users the ability to categorize their creations as public, private, or starred. This intricate system enhances the user experience by providing granular control over organizing and accessing geometric models. Users can effortlessly navigate through their constructions based on their sharing preferences and priority levels, fostering a more intuitive and personalized interaction with the app.
+
+
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/67411ef7-5d04-48c8-a409-992883f69881)
 
 <br>
 Enhanced Database Schema: Developed an optimized database schema to facilitate more efficient storage and retrieval of user constructions. By structuring the database schema in a streamlined manner, data access and manipulation operations are expedited, resulting in improved performance and responsiveness of the application. This enhancement ensures a seamless user experience, even when dealing with large volumes of geometric data, thereby enhancing the overall usability and scalability of the app.
+
+
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/77c365f7-682c-45a3-996f-d38f074eee16)
 <br>
 
@@ -72,11 +76,15 @@ Real-Time Updates and Collaboration: Leveraged Firebase's real-time capabilities
 
 ## User Engagement and Analytics
 User Accounts: This update to the structure of newly created user accounts was pivotal for testing new functionalities and ensuring consistency in the database. While the overall database structure still requires some refinement, particularly in the renaming of collections, the adjustments made to user accounts were crucial for establishing uniformity and facilitating the utilization of newly integrated star/unstar functionality.
+
+
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/89798963-80f8-4363-81a3-0a534b3052b5)
 
 
 <br>
 Star/Unstar: Among the key features requested by our sponsors, the addition of star/unstar functionality demanded a comprehensive understanding and implementation process. This entailed a thorough grasp of the database structure, data retrieval methods, integration of new interface elements, adaptation of views to accommodate additional lists, and establishment of event handling mechanisms, among other intricacies.
+
+
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/8bfad93b-2d84-481f-af69-8dbb903c1542)
 <br>
 
