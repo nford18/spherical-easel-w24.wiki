@@ -59,9 +59,12 @@ Interacting with these two collections constitutes the primary focus of our func
 
 ## Technical Highlights
 Sophisticated Construction Management System: Implemented a nuanced system for managing constructions, offering users the ability to categorize their creations as public, private, or starred. This intricate system enhances the user experience by providing granular control over organizing and accessing geometric models. Users can effortlessly navigate through their constructions based on their sharing preferences and priority levels, fostering a more intuitive and personalized interaction with the app.
+
 <br>
 Enhanced Database Schema: Developed an optimized database schema to facilitate more efficient storage and retrieval of user constructions. By structuring the database schema in a streamlined manner, data access and manipulation operations are expedited, resulting in improved performance and responsiveness of the application. This enhancement ensures a seamless user experience, even when dealing with large volumes of geometric data, thereby enhancing the overall usability and scalability of the app.
-<br><br>
+<br>
+
+<br>
 Real-Time Updates and Collaboration: Leveraged Firebase's real-time capabilities to enable seamless collaboration and instant updates across multiple users. This feature allows users to collaboratively work on shared constructions in real-time, fostering a sense of community and facilitating collaborative learning experiences. Real-time updates ensure that all users have access to the latest version of constructions, promoting efficient communication and collaboration within the app's ecosystem.
 <br>
 
