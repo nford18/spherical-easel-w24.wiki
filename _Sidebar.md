@@ -2,7 +2,6 @@
   - [Spherical Easel Wiki Home](https://github.com/nford18/spherical-easel-w24/wiki#spherical-easel-wiki-home)
 
 **Final Deliverables**
-  - [Project Video (YouTube Format)](#project-video-youtube-format)
   - [Project Video (HD)](https://drive.google.com/drive/folders/1LoGhvECTRTR0sn3mVuS6DJ1wIg1vR9G2?usp=drive_link)
   - [Final Report](final-report)
   - [Final Presentation](https://gvsu365-my.sharepoint.com/:p:/g/personal/roecal_mail_gvsu_edu/EfamgyU1i4tDgGsUzM3xnK4BPoQXPLdbtRoF2wUyZu1kUQ?e=QQxagU)
