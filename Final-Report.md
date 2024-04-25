@@ -24,7 +24,7 @@ The application’s data management capabilities are robust, utilizing Firebase 
 The functionality and systematic organization of Spherical Easel are further detailed in the accompanying system overview diagram (Figure 1). This diagram illustrates the comprehensive data flow from the user interface through the Firebase back-end, highlighting how the application manages user interactions, data storage, and community features within a secure and efficient framework.
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/5503e424-558c-4b72-8bec-1f46bc055e7a)
-Figure 1: System Overview
+_Figure 1: System Overview_
 
 # Spherical Easel<br>
 
@@ -36,27 +36,31 @@ Spherical Easel is designed as a web application leveraging Vue.js for the front
 Spherical Constructions: The cornerstone of this app lies in its spherical constructions, which serve as visual representations of spherical geometry. Users can manipulate and interact with these constructions using a multitude of tools available within the app. Upon creating a construction, users are granted the option to save it, with the flexibility to keep it private for personal use or share it publicly for others to explore. Private constructions are stored under the user's profile in a designated section of the database, while public constructions are stored in two locations: within the public constructions collection and also under the user's profile. Loading saved constructions involves retrieving the list of tools utilized for each construction from the database and rendering them in the view. User engagement with these constructions constitutes the primary focus of the project this semester. The integration of database functionalities, particularly in the context of saving and deleting constructions, has been instrumental in shaping the development and deployment of this project's key features.
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/8e93da6e-e3fd-4287-9eae-68041740399c)
+_Figure 2: Spherical construction canvas_
+
 <br>
 
-User Interface: A Vue.js-based interface offering a wide range of tools for creating and interacting with spherical geometrical constructions.
-Database and Backend Services: Utilizes Firebase for user authentication, data storage, and real-time updates.
-Construction Management: Features for creating, saving, sharing, and managing geometric constructions, with a focus on enhancing user engagement through public and private sharing options​
+## User Interface
+A Vue.Js based front end interface offering a wide range of tools for creating and interacting with spherical geometrical constructions. We implemented a new filtering and sorting algorithm for new and existing constructions, allowing for a more streamlined options menu. Additionally, we configured the constructions tab under the main navigation panel to display a 'starred constructions' list that will allow users to save and retrieve previously liked constructions from the global constructions list available. Finally, we have implemented several new UI buttons for starring and unstarring, as well as a button to revert the publicity of a users owned construction. this allows for flexibility on how a user structures their different construction lists. 
 <br>
+![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/6a5f603b-7684-45a8-abd9-f096a7078130)
+![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/6ca3f9ca-1b4a-4e94-b062-5851174fb819)
+![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/d0d6c95f-efb9-40b9-adca-532ee1b8fd8f)
+_Figure 3: option buttons available per construction type_
 
 <br>
 Firebase Database: The architecture of the database forms the backbone of the app's functionality. Management of user lists involves leveraging various CRUD commands provided by Firebase. Our project this semester primarily utilizes two key sections of the database:
 <br><br>
 1. User Collections: This section stores user documents with the document ID matching the user ID. Within each user document, essential information such as user-created constructions, user details (name, role), and starred constructions are stored. 
 
-
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/468ac6a2-c8d9-4cd2-a911-76fd40ab4419)
-Figure 2: User Document Structure
+_Figure 4: User Document Structure_
 <br><br>
 2. Construction Collection: This collection houses documents representing public constructions. Each document contains information about the construction, including the author and the private document ID.
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/185ff3ed-8897-4ba1-aecb-fd1b33223d63)
-Figure 3: Public Construction Collection Structure
+_Figure 5: Public Construction Collection Structure_
 
 <br><br>
 Interacting with these two collections constitutes the primary focus of our functions. Establishing which collections and documents to update upon invoking a function was crucial in designing the logic for these functions. For example, when starring or unstarring constructions, accessing different parts of the database is necessary, each requiring distinct approaches. Similarly, when converting a construction to private status, access to the public constructions collection is required to delete the corresponding public document. This meticulous management ensures seamless operation and data integrity within the app.
@@ -67,15 +71,14 @@ Sophisticated Construction Management System: Implemented a nuanced system for m
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/67411ef7-5d04-48c8-a409-992883f69881)
-
-Figure 4: Construction Lists UI
+_Figure 6: Construction Lists UI_
 
 <br>
 Enhanced Database Schema: Developed an optimized database schema to facilitate more efficient storage and retrieval of user constructions. By structuring the database schema in a streamlined manner, data access and manipulation operations are expedited, resulting in improved performance and responsiveness of the application. This enhancement ensures a seamless user experience, even when dealing with large volumes of geometric data, thereby enhancing the overall usability and scalability of the app.
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/7f51473e-bd79-4678-96e7-d195f5ee36b6)
-Figure 5: Updates to User and Construction Schema
+_Figure 7: Updates to User and Construction Schema_
 <br>
 
 <br>
@@ -87,15 +90,14 @@ User Accounts: This update to the structure of newly created user accounts was p
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/89798963-80f8-4363-81a3-0a534b3052b5)
-Figure 6: User Document Fields
+_Figure 8: User Document Fields_
 
 <br>
 Star/Unstar: Among the key features requested by our sponsors, the addition of star/unstar functionality demanded a comprehensive understanding and implementation process. This entailed a thorough grasp of the database structure, data retrieval methods, integration of new interface elements, adaptation of views to accommodate additional lists, and establishment of event handling mechanisms, among other intricacies.
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/8bfad93b-2d84-481f-af69-8dbb903c1542)
-
-Figure 7: New "Star Construction" Button
+_Figure 9: New "Star Construction" Button_
 <br>
 
 ## Technical Growth Areas
