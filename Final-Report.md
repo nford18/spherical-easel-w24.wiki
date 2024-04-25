@@ -27,7 +27,7 @@ The functionality and systematic organization of Spherical Easel are further det
 Figure 1: System Overview
 
 # Spherical Easel
-<br>
+<br><br>
 ## System Overview
 Spherical Easel is designed as a web application leveraging Vue.js for the frontend and Firebase for backend services, including authentication and cloud-based storage. The system allows for real-time interaction with geometric constructions on a spherical model.
 
