@@ -26,9 +26,6 @@ The functionality and systematic organization of Spherical Easel are further det
 ![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/5503e424-558c-4b72-8bec-1f46bc055e7a)
 Figure 1: System Overview
 
-The system overview diagram for Spherical Easel mirrors the clarity and systematic precision seen in the provided example. It encapsulates the user's interaction with the web interface, the subsequent data flow through the Firebase back end, and the ultimate manifestation of the user's work in both the private and shared spaces of the application. This interconnected framework not only ensures the fluid operation of the platform but also symbolizes the harmonious integration of user-centric design with advanced technological capabilities.
-<br>
-
 # Spherical Easel
 <br>
 
