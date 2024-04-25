@@ -44,23 +44,22 @@ _Figure 2: Spherical construction canvas_
 A Vue.Js based front end interface offering a wide range of tools for creating and interacting with spherical geometrical constructions. We implemented a new filtering and sorting algorithm for new and existing constructions, allowing for a more streamlined options menu. Additionally, we configured the constructions tab under the main navigation panel to display a 'starred constructions' list that will allow users to save and retrieve previously liked constructions from the global constructions list available. Finally, we have implemented several new UI buttons for starring and unstarring, as well as a button to revert the publicity of a users owned construction. this allows for flexibility on how a user structures their different construction lists. 
 <br>
 ![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/6a5f603b-7684-45a8-abd9-f096a7078130)
-![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/6ca3f9ca-1b4a-4e94-b062-5851174fb819)
-![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/d0d6c95f-efb9-40b9-adca-532ee1b8fd8f)
 _Figure 3: option buttons available per construction type_
-
 <br>
-Firebase Database: The architecture of the database forms the backbone of the app's functionality. Management of user lists involves leveraging various CRUD commands provided by Firebase. Our project this semester primarily utilizes two key sections of the database:
+
+## Firebase Database
+The architecture of the database forms the backbone of the app's functionality. Management of user lists involves leveraging various CRUD commands provided by Firebase. Our project this semester primarily utilizes two key sections of the database:
 <br><br>
-1. User Collections: This section stores user documents with the document ID matching the user ID. Within each user document, essential information such as user-created constructions, user details (name, role), and starred constructions are stored. 
+1. **User Collections**: This section stores user documents with the document ID matching the user ID. Within each user document, essential information such as user-created constructions, user details (name, role), and starred constructions are stored. 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/468ac6a2-c8d9-4cd2-a911-76fd40ab4419)
 _Figure 4: User Document Structure_
 <br><br>
-2. Construction Collection: This collection houses documents representing public constructions. Each document contains information about the construction, including the author and the private document ID.
+2. **Construction Collection**: This collection houses documents representing public constructions. Each document contains information about the construction, including the author and the private document ID.
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/185ff3ed-8897-4ba1-aecb-fd1b33223d63)
-_Figure 5: Public Construction Collection Structure_
+<br>_Figure 5: Public Construction Collection Structure_
 
 <br><br>
 Interacting with these two collections constitutes the primary focus of our functions. Establishing which collections and documents to update upon invoking a function was crucial in designing the logic for these functions. For example, when starring or unstarring constructions, accessing different parts of the database is necessary, each requiring distinct approaches. Similarly, when converting a construction to private status, access to the public constructions collection is required to delete the corresponding public document. This meticulous management ensures seamless operation and data integrity within the app.
