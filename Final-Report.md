@@ -39,39 +39,29 @@ Spherical Constructions: The cornerstone of this app lies in its spherical const
 ![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/8e93da6e-e3fd-4287-9eae-68041740399c)
 <br>
 
-# User Interface
+User Interface: A Vue.js-based interface offering a wide range of tools for creating and interacting with spherical geometrical constructions.
+Database and Backend Services: Utilizes Firebase for user authentication, data storage, and real-time updates.
+Construction Management: Features for creating, saving, sharing, and managing geometric constructions, with a focus on enhancing user engagement through public and private sharing options​
+<br>
 
-A Vue.js-based interface offers a wide range of tools for creating and interacting with spherical geometrical constructions.
+<br>
+Firebase Database: The architecture of the database forms the backbone of the app's functionality. Management of user lists involves leveraging various CRUD commands provided by Firebase. Our project this semester primarily utilizes two key sections of the database:
+<br><br>
+1. User Collections: This section stores user documents with the document ID matching the user ID. Within each user document, essential information such as user-created constructions, user details (name, role), and starred constructions are stored. 
 
-# Database and Backend Services
 
-Utilizes Firebase for user authentication, data storage, and real-time updates.
+![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/468ac6a2-c8d9-4cd2-a911-76fd40ab4419)
+Figure 2: User Document Structure
+<br><br>
+2. Construction Collection: This collection houses documents representing public constructions. Each document contains information about the construction, including the author and the private document ID.
 
-## Construction Management
 
-Features tools for creating, saving, sharing, and managing geometric constructions. It emphasizes enhancing user engagement through options for both public and private sharing.
+![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/185ff3ed-8897-4ba1-aecb-fd1b33223d63)
+Figure 3: Public Construction Collection Structure
 
-# Firebase Database Architecture
-
-The architecture of the database forms the backbone of the application's functionality. Management of user lists involves leveraging various CRUD commands provided by Firebase.
-
-## User Collections
-
-This section stores user documents with the document ID matching the user ID. Each user document contains essential information such as user-created constructions, user details (name, role), and starred constructions.
-
-![User Document Structure](https://github.com/nford18/spherical-easel-w24/assets/77558961/468ac6a2-c8d9-4cd2-a911-76fd40ab4419)  
-**Figure 2:** User Document Structure
-
-## Construction Collection
-
-This collection houses documents representing public constructions. Each document contains details about the construction, including the author and the private document ID.
-
-![Public Construction Collection Structure](https://github.com/nford18/spherical-easel-w24/assets/77558961/185ff3ed-8897-4ba1-aecb-fd1b33223d63)  
-**Figure 3:** Public Construction Collection Structure
-
-## Function Logic and Data Integrity
-
-Interacting with these two collections is the primary focus of our functions. Determining which collections and documents to update upon invoking a function was crucial in designing the logic for these operations. For instance, when starring or unstarring constructions, accessing different parts of the database is necessary, each requiring distinct approaches. Similarly, when converting a construction to private status, access to the public constructions collection is required to delete the corresponding public document. This meticulous management ensures seamless operation and data integrity within the app.
+<br><br>
+Interacting with these two collections constitutes the primary focus of our functions. Establishing which collections and documents to update upon invoking a function was crucial in designing the logic for these functions. For example, when starring or unstarring constructions, accessing different parts of the database is necessary, each requiring distinct approaches. Similarly, when converting a construction to private status, access to the public constructions collection is required to delete the corresponding public document. This meticulous management ensures seamless operation and data integrity within the app.
+<br>
 
 ## Technical Highlights
 Sophisticated Construction Management System: Implemented a nuanced system for managing constructions, offering users the ability to categorize their creations as public, private, or starred. This intricate system enhances the user experience by providing granular control over organizing and accessing geometric models. Users can effortlessly navigate through their constructions based on their sharing preferences and priority levels, fostering a more intuitive and personalized interaction with the app.
