@@ -85,7 +85,7 @@ User Accounts: This update to the structure of newly created user accounts was p
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/89798963-80f8-4363-81a3-0a534b3052b5)
-_Figure 8: User Document Fields_
+<br>_Figure 8: User Document Fields_
 
 <br>
 Star/Unstar: Among the key features requested by our sponsors, the addition of star/unstar functionality demanded a comprehensive understanding and implementation process. This entailed a thorough grasp of the database structure, data retrieval methods, integration of new interface elements, adaptation of views to accommodate additional lists, and establishment of event handling mechanisms, among other intricacies.
