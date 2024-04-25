@@ -60,7 +60,6 @@ _Figure 4: User Document Structure_
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/185ff3ed-8897-4ba1-aecb-fd1b33223d63)
 <br>_Figure 5: Public Construction Collection Structure_
 
-<br><br>
 Interacting with these two collections constitutes the primary focus of our functions. Establishing which collections and documents to update upon invoking a function was crucial in designing the logic for these functions. For example, when starring or unstarring constructions, accessing different parts of the database is necessary, each requiring distinct approaches. Similarly, when converting a construction to private status, access to the public constructions collection is required to delete the corresponding public document. This meticulous management ensures seamless operation and data integrity within the app.
 <br>
 
