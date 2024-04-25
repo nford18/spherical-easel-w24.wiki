@@ -68,7 +68,7 @@ Sophisticated Construction Management System: Implemented a nuanced system for m
 
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/67411ef7-5d04-48c8-a409-992883f69881)
-_Figure 6: Construction Lists UI_
+<br>_Figure 6: Construction Lists UI_
 
 <br>
 Enhanced Database Schema: Developed an optimized database schema to facilitate more efficient storage and retrieval of user constructions. By structuring the database schema in a streamlined manner, data access and manipulation operations are expedited, resulting in improved performance and responsiveness of the application. This enhancement ensures a seamless user experience, even when dealing with large volumes of geometric data, thereby enhancing the overall usability and scalability of the app.
