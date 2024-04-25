@@ -37,7 +37,6 @@ Spherical Constructions: The cornerstone of this app lies in its spherical const
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/8e93da6e-e3fd-4287-9eae-68041740399c)
 _Figure 2: Spherical construction canvas_
-
 <br>
 
 ## User Interface
