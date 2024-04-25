@@ -93,7 +93,7 @@ Star/Unstar: Among the key features requested by our sponsors, the addition of s
 
 ![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/6ca3f9ca-1b4a-4e94-b062-5851174fb819)
 ![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/d0d6c95f-efb9-40b9-adca-532ee1b8fd8f)
-_Figure 9: New "Star Construction", "Un-Star Construction" Buttons_
+<br>_Figure 9: New "Star Construction", "Un-Star Construction" Buttons_
 <br>
 
 ## Technical Growth Areas
