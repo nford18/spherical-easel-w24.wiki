@@ -43,7 +43,7 @@ _Figure 2: Spherical construction canvas_
 A Vue.Js based front end interface offering a wide range of tools for creating and interacting with spherical geometrical constructions. We implemented a new filtering and sorting algorithm for new and existing constructions, allowing for a more streamlined options menu. Additionally, we configured the constructions tab under the main navigation panel to display a 'starred constructions' list that will allow users to save and retrieve previously liked constructions from the global constructions list available. Finally, we have implemented several new UI buttons for starring and unstarring, as well as a button to revert the publicity of a users owned construction. this allows for flexibility on how a user structures their different construction lists. 
 <br>
 ![image](https://github.com/nford18/spherical-easel-w24/assets/100630232/6a5f603b-7684-45a8-abd9-f096a7078130)
-_Figure 3: option buttons available per construction type_
+<br>_Figure 3: option buttons available per construction type_
 <br>
 
 ## Firebase Database
