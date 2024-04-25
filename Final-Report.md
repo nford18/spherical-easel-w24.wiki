@@ -65,11 +65,13 @@ Interacting with these two collections constitutes the primary focus of our func
 
 ## Technical Highlights
 Sophisticated Construction Management System: Implemented a nuanced system for managing constructions, offering users the ability to categorize their creations as public, private, or starred. This intricate system enhances the user experience by providing granular control over organizing and accessing geometric models. Users can effortlessly navigate through their constructions based on their sharing preferences and priority levels, fostering a more intuitive and personalized interaction with the app.<br>
+
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/67411ef7-5d04-48c8-a409-992883f69881)
 <br>_Figure 6: Construction Lists UI_
 
 <br>
 Enhanced Database Schema: Developed an optimized database schema to facilitate more efficient storage and retrieval of user constructions. By structuring the database schema in a streamlined manner, data access and manipulation operations are expedited, resulting in improved performance and responsiveness of the application. This enhancement ensures a seamless user experience, even when dealing with large volumes of geometric data, thereby enhancing the overall usability and scalability of the app.<br>
+
 ![image](https://github.com/nford18/spherical-easel-w24/assets/77558961/7f51473e-bd79-4678-96e7-d195f5ee36b6)
 _Figure 7: Updates to User and Construction Schema_
 <br>
